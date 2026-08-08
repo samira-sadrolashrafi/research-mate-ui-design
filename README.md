@@ -1,36 +1,50 @@
 # Research Mate — UI Design & Interactive Prototype
 
-Research Mate is a desktop web application UI concept designed in Figma for managing academic research projects and related activities.
+Research Mate is a desktop web application UI concept designed in Figma for managing and exploring academic research projects.
 
-The project focuses on creating a clear and consistent Persian RTL interface for users who need to browse research projects, manage project-related information, and create new research opportunities.
+The project features a Persian right-to-left interface and focuses on organizing research-related information through dashboards, project listings, search and filtering controls, forms, and structured navigation.
 
-## Figma Prototype
+## Project Links
 
-[View the Research Mate design and interactive prototype in Figma](https://www.figma.com/design/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=0-1&t=R4s8ryhrAJE5PAsN-1)
+- [View Digital Wireframes in Figma](https://www.figma.com/design/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=129-283&t=bQ2n9ScQKqxR5EYF-1)
+- [View High-Fidelity Mockups in Figma](https://www.figma.com/design/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=0-1&t=bQ2n9ScQKqxR5EYF-1)
+- [View Interactive Prototype in Figma](https://www.figma.com/proto/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=104-9&p=f&t=lGw6WBeKwhqymyJG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1)
 
 ## About the Project
 
-Research Mate is a UI design project focused on creating a structured interface for managing and exploring academic research projects.
+Research Mate is a UI design project focused on creating a structured interface for an academic research project platform.
 
-The interface includes authentication, project browsing, search and filtering, dashboard-based information management, and project creation workflows.
+The interface includes authentication, project browsing, search and filtering, dashboard-based information management, and project creation.
 
-The design was developed progressively from early wireframes into detailed mockups and an interactive prototype, with attention to information hierarchy, visual consistency, navigation, and the organization of complex content.
+The project was developed progressively from initial paper sketches to digital wireframes, high-fidelity mockups, and finally an interactive prototype.
 
 ## Design Process
 
-The project followed a step-by-step interface design process:
+### 1. Paper Wireframes
 
-1. **Paper Wireframes**  
-   Initial screen layouts and interface ideas were sketched on paper to explore page structure, content placement, and navigation before moving into digital design.
+The design process began with wireframes drawn on paper. These early sketches were used to explore page structure, content placement, navigation, and the general arrangement of interface elements before working on visual details.
 
-2. **Digital Wireframes**  
-   The initial concepts were recreated as low-fidelity wireframes in Figma. At this stage, the main focus was on layout, information organization, screen structure, and user flow rather than visual styling.
+### 2. Digital Wireframes
 
-3. **High-Fidelity Mockups**  
-   The wireframes were developed into detailed mockups with a consistent visual language, including typography, colors, spacing, navigation elements, cards, buttons, forms, and other interface components.
+The paper wireframes were then recreated as low-fidelity digital wireframes in Figma.
 
-4. **Interactive Prototype**  
-   The final mockup screens were connected using Figma's prototyping tools to demonstrate navigation between screens and simulate the intended interaction flow.
+At this stage, the focus was on screen structure, information organization, navigation, and the placement of major interface elements rather than colors and detailed visual styling.
+
+[View the Digital Wireframes in Figma](https://www.figma.com/design/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=129-283&t=bQ2n9ScQKqxR5EYF-1)
+
+### 3. High-Fidelity Mockups
+
+The digital wireframes were developed into detailed mockups with a consistent visual language.
+
+Typography, colors, spacing, navigation elements, cards, buttons, form controls, and other interface elements were added and refined to create the final screens.
+
+[View the High-Fidelity Mockups in Figma](https://www.figma.com/design/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=0-1&t=bQ2n9ScQKqxR5EYF-1)
+
+### 4. Interactive Prototype
+
+The final mockup screens were connected using Figma's prototyping tools to demonstrate navigation between screens and simulate the intended interaction flow.
+
+[View the Interactive Prototype in Figma](https://www.figma.com/proto/hmkzmlJYpjMhesYHVI94kl/Research_Mate_T05?node-id=104-9&p=f&t=lGw6WBeKwhqymyJG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1)
 
 ## My Role
 
@@ -44,10 +58,10 @@ The project followed a step-by-step interface design process:
 - Form design
 - Search and filtering interface design
 - High-fidelity mockup creation
-- Consistent visual pattern development
+- Visual consistency across screens
 - Interactive prototyping and screen navigation
 
-## Designed Screens
+## Selected Screens
 
 ### Login
 
@@ -57,13 +71,13 @@ The login screen provides a focused authentication interface with clearly organi
 
 ### Projects List
 
-The projects list screen provides an interface for browsing research opportunities using project cards, search functionality, filtering options, project information, and pagination controls.
+The projects list screen provides an interface for browsing research projects using project cards, search functionality, filtering options, project information, and pagination controls.
 
 ![Projects List](screenshots/projects_list.png)
 
 ### Professor Dashboard
 
-The professor dashboard organizes different types of information into a centralized interface, including project statistics, recent activity, project-related requests, current projects, quick actions, and navigation between different areas of the platform.
+The professor dashboard organizes project-related information in a centralized interface, including statistics, recent activity, requests, current projects, quick actions, and navigation between different sections.
 
 ![Professor Dashboard](screenshots/professor_dashboard.png)
 
@@ -76,16 +90,16 @@ The create-project screen provides a structured multi-section form for entering 
 ## Design Highlights
 
 - Persian right-to-left interface
-- Consistent navigation across multiple application screens
+- Consistent navigation across multiple screens
 - Clear visual hierarchy for information-heavy interfaces
 - Dashboard-based information organization
-- Search and filtering controls for research projects
+- Search and filtering controls
 - Card-based project presentation
 - Structured multi-section forms
-- Consistent use of typography, spacing, colors, buttons, and form controls
+- Consistent typography, spacing, colors, buttons, and form controls
 - Repeated visual patterns across related screens
-- Clear separation between primary and secondary actions
-- Interactive navigation between screens through a Figma prototype
+- Clear distinction between primary and secondary actions
+- Interactive navigation between screens
 
 ## Tool Used
 
@@ -96,18 +110,18 @@ The create-project screen provides a structured multi-section form for entering 
 ```text
 research-mate-ui-design/
 └── screenshots/
+    ├── create_project.png
     ├── login.png
-    ├── projects_list.png
     ├── professor_dashboard.png
-    └── create_project.png
+    └── projects_list.png
 ```
 
 ## Purpose
 
-The purpose of this project was to practice a complete interface design workflow, beginning with early paper sketches and progressing through digital wireframes, high-fidelity mockups, and an interactive prototype.
+The purpose of this project was to practice a complete interface design workflow, starting from early paper wireframes and progressing through digital wireframes, high-fidelity mockups, and an interactive prototype.
 
-The project focused on transforming initial interface ideas into structured digital screens while improving skills in information organization, visual hierarchy, dashboard and form design, consistency across multiple screens, and interactive prototyping.
+The project focused on transforming initial interface ideas into structured digital screens while developing skills in information organization, visual hierarchy, consistency across multiple screens, dashboard and form design, and interactive prototyping.
 
 ## Author
 
-Samira Sadrolashrafi
+samira sadrolashrafi
